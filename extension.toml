@@ -1,0 +1,8 @@
+id = "azure-moraine-theme"
+name = "Azure Moraine Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A azure moraine theme for Zed."
+repository = "https://github.com/example/azure-moraine-theme"
+themes = ["./themes/azure-moraine.json"]
